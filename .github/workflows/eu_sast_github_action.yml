@@ -33,6 +33,7 @@ jobs:
           asoc_secret: Ieuy2iZ0tkwrslDmBEMPCWtXmIuJyZu2T07KRVjbx+Zp
           application_id: bd16c211-3f8a-475c-8944-cf2f75f598fd
           service_url: https://cloud.appscan.com
-          scan_name: "SAST ${{ steps.date.outputs.date }} test check"
+          scan_name: "New SAST ${{ steps.date.outputs.date }} test check"
           wait_for_analysis: true
           static_analysis_only: true
+          sast_scan_id: ec261135-e673-489a-87ee-560acc2a80b9
